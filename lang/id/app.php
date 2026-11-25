@@ -1334,4 +1334,18 @@ return [
         'discount' => 'Diskon',
     ],
 
+    // Pagination (resources/views/vendor/pagination)
+    'pagination' => [
+        'label' => 'Navigasi halaman',
+        'showing' => 'Menampilkan',
+        'results' => 'data',
+        'previous' => 'Sebelumnya',
+        'next' => 'Berikutnya',
+        'first' => 'Halaman pertama',
+        'last' => 'Halaman terakhir',
+        'go_to_page' => 'Ke halaman :page',
+        'page_of' => 'Halaman :current dari :last',
+        'page_of_simple' => 'Halaman :current',
+    ],
+
 ];

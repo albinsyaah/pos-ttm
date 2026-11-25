@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use App\Services\PayableService;
 use Illuminate\Support\Facades\Gate;
+use Illuminate\Pagination\Paginator;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 
@@ -22,6 +23,11 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Custom pagination markup that matches the site UI; every
+        // ->links() call in the views picks these up automatically.
+        Paginator::defaultView('vendor.pagination.custom');
+        Paginator::defaultSimpleView('vendor.pagination.simple');
+
         // Super Admin always passes every permission/ability check, so a
         // Super Admin never has to be granted individual permissions.
         Gate::before(function ($user, string $ability) {

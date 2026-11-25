@@ -694,3 +694,125 @@ main :not(td) > table > tbody > tr > td[colspan].text-center {
     color: var(--ink-400);
     border-right: 0;
 }
+
+/* ---------------------------------------------------------------
+   Pagination (resources/views/vendor/pagination/*.blade.php)
+   Memakai variabel warna yang sama dengan seluruh website.
+   --------------------------------------------------------------- */
+.pager {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem 1.25rem;
+}
+
+.pager-info {
+    font-size: .8125rem;
+    color: var(--ink-400);
+}
+
+.pager-info strong {
+    color: var(--ink-900);
+    font-weight: 600;
+}
+
+.pager-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .375rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pager-btn {
+    min-width: 2.25rem;
+    height: 2.25rem;
+    padding: 0 .65rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+    border-radius: 999px;
+    background: var(--card);
+    border: 1px solid var(--table-border, var(--ink-200));
+    color: var(--ink-700);
+    font-size: .8125rem;
+    font-weight: 500;
+    line-height: 1;
+    text-decoration: none;
+    user-select: none;
+    transition: background-color .15s ease, color .15s ease, border-color .15s ease, transform .1s ease;
+}
+
+.pager-btn i {
+    font-size: .7rem;
+}
+
+a.pager-btn:hover {
+    background: var(--brand-100);
+    border-color: var(--brand-100);
+    color: var(--brand-600);
+}
+
+a.pager-btn:active {
+    transform: scale(.95);
+}
+
+.pager-btn.is-active {
+    background: var(--brand-600);
+    border-color: var(--brand-600);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 8px 16px -8px rgba(59, 76, 246, .55);
+}
+
+.pager-btn.is-disabled {
+    background: var(--surface);
+    border-color: transparent;
+    color: var(--ink-400);
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.pager-dots {
+    min-width: 1.5rem;
+    padding: 0;
+    background: transparent;
+    border-color: transparent;
+    color: var(--ink-400);
+}
+
+.pager-btn-text {
+    padding: 0 1rem;
+}
+
+/* Mobile: tampilkan "Halaman x dari y" saja, daftar nomor disembunyikan */
+.pager-compact {
+    display: none;
+    padding: 0 .5rem;
+    font-size: .8125rem;
+    font-weight: 600;
+    color: var(--ink-700);
+}
+
+@media (max-width: 639.98px) {
+    .pager {
+        justify-content: center;
+    }
+
+    .pager-info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .pager-hide-sm {
+        display: none;
+    }
+
+    .pager-compact {
+        display: block;
+    }
+}

@@ -1335,4 +1335,18 @@ return [
         'discount' => 'Discount',
     ],
 
+    // Pagination (resources/views/vendor/pagination)
+    'pagination' => [
+        'label' => 'Pagination navigation',
+        'showing' => 'Showing',
+        'results' => 'results',
+        'previous' => 'Previous',
+        'next' => 'Next',
+        'first' => 'First page',
+        'last' => 'Last page',
+        'go_to_page' => 'Go to page :page',
+        'page_of' => 'Page :current of :last',
+        'page_of_simple' => 'Page :current',
+    ],
+
 ];
